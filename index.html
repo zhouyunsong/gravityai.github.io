@@ -3,42 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GravityAI — Research at Gewu AI</title>
-<meta name="description" content="GravityAI is the research division of Gewu AI. We study how robots learn from human movement and physical interaction.">
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script src="field.js" defer></script>
+<title>GravityAI — Dexterous manipulation at Gewu AI</title>
+<meta name="description" content="GravityAI is the research division of Gewu AI. We study how robotic hands improve their dexterity by learning from physical interaction.">
+<meta name="theme-color" content="#f8f8f5">
+<meta property="og:title" content="GravityAI — Research at Gewu AI">
+<meta property="og:type" content="website">
+<meta property="og:description" content="How can robotic hands learn from each grasp, slip and correction?">
+<meta property="og:image" content="https://zhouyunsong.github.io/gravityai.github.io/media/cover.jpg">
+<meta property="og:image:alt" content="GravityAI, the research division of Gewu AI, beside a flowing field of particles">
+<meta property="og:url" content="https://zhouyunsong.github.io/gravityai.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg?v=2" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="site.js"></script>
+<script defer src="field.js?v=2"></script>
 </head>
 <body id="top">
-<header><a class="brand" href="#top"><img src="mark.svg" alt="">GravityAI</a>
-<nav><a href="#research">Research</a><a href="#about">About</a></nav></header>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="mark.svg?v=2" alt="">GravityAI</a>
+  <nav aria-label="Main">
+    <a href="#research">Research</a><a href="#work">Projects</a><a href="#about">About</a><a href="#careers">Join us <span aria-hidden="true">↘</span></a>
+  </nav>
+</header>
 <main>
-<section class="hero">
-<div class="copy">
-<div class="label">Research division of Gewu AI</div>
-<h1>GravityAI</h1>
-<p>We study how robots learn to understand the physical world and act in it.</p>
-<a class="more" href="#research">Explore research <span aria-hidden="true">↓</span></a>
-</div>
-<figure>
-<canvas aria-hidden="true"></canvas>
-<figcaption><button hidden aria-label="Pause animation"></button>Fig. 01 &nbsp; / &nbsp; Gravity field</figcaption>
-</figure>
-</section>
-<section id="research" class="block">
-<h2>Research</h2>
-<div class="topics">
-<details open><summary><small>01</small>World models</summary>
-<p>How will an object move when a robot touches it? We study how models can predict the effects of an action before a robot commits to it.</p></details>
-<details><summary><small>02</small>Dexterous manipulation</summary>
-<p>Turning a key or adjusting a slipping grip takes a series of small corrections. We explore how robots can use feedback from physical contact to make those corrections in real time.</p></details>
-<details><summary><small>03</small>Learning from people</summary>
-<p>A human hand and a robot gripper can open the same drawer in different ways. We ask which parts of a human demonstration a robot can carry over to its own body.</p></details>
-</div>
-</section>
-<section id="about" class="block"><h2>About</h2>
-<div><p class="statement">GravityAI is the research division of Gewu AI <span lang="zh">（格物通智）</span>.</p>
-<p>Our work starts with everyday movements. By studying how people handle objects, we explore what robots need to perceive, predict and control to perform those same tasks.</p></div></section>
+  <section class="hero">
+    <div class="copy">
+      <div class="label">Research division of Gewu AI</div>
+      <h1>GravityAI</h1>
+      <p>We study how robotic hands learn from each grasp, slip and correction.</p>
+      <a class="more" href="#research">Explore research <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="field">
+      <canvas aria-hidden="true"></canvas>
+      <figcaption><button hidden aria-label="Pause animation"></button>Fig. 01 &nbsp; / &nbsp; Gravity field</figcaption>
+    </figure>
+  </section>
+
+  <section id="research" class="wrap section">
+    <div class="label">Dexterous manipulation &nbsp; / &nbsp; PSI</div>
+    <div class="split">
+      <h2>Physical self-evolution<br>for robotic hands</h2>
+      <p class="lead">A robotic hand twists a bottle cap. Its fingers slip. Should it squeeze harder, change its grip or turn more slowly? We study how a robot can use that experience to make its next attempt better.</p>
+    </div>
+    <div class="steps">
+      <article>
+        <div class="diagram">
+          <svg viewBox="0 0 260 130" aria-hidden="true">
+            <defs><path id="disc" d="M0 -44A44 44 0 1 1 -.01 -44Z"/></defs>
+            <g stroke-dasharray="2 4" opacity=".6"><path d="M16 65H244M130 4V126"/><circle cx="130" cy="65" r="58"/></g>
+            <g transform="translate(130 65)"><use href="#disc"/><circle r="37" stroke-dasharray="1 3" stroke-width="8"/></g>
+            <path d="M9 43H63a22 22 0 0 1 0 44H9M251 43H197a22 22 0 0 0 0 44H251"/>
+            <path d="M41 65H79m-8 -6 8 6-8 6M219 65H181m8 -6-8 6 8 6" stroke-width="2"/>
+            <path d="M88 52Q84 65 88 78M172 52Q176 65 172 78" stroke-width="4"/>
+          </svg>
+        </div>
+        <h3><small>01</small>Infer contact</h3>
+        <p>Where do fingers meet the cap? We use inverse physics models to estimate contact points and forces from visible motion.</p>
+      </article>
+      <article>
+        <div class="diagram">
+          <svg viewBox="0 0 260 130" aria-hidden="true">
+            <g stroke-dasharray="2 4" opacity=".55"><path d="M24 65H236M130 4V126M24 24H236M24 106H236"/></g>
+            <path d="M20 99C60 98 60 30 94 30S121 98 154 98S184 47 240 47" stroke-dasharray="5 4"/>
+            <path d="M20 99C44 98 55 62 70 48S96 15 108 34L113 29L117 49L121 38L125 60L129 49L134 78L139 69C150 88 163 87 178 78S205 43 240 47" stroke-width="2"/>
+            <path d="M108 15V115M139 15V115" stroke-dasharray="2 3"/>
+            <g fill="currentColor"><circle cx="108" cy="34" r="3"/><circle cx="139" cy="69" r="3"/></g>
+          </svg>
+        </div>
+        <h3><small>02</small>Sense the slip</h3>
+        <p>We compare the model’s predictions with force and touch signals to tell when a finger slides across the cap instead of turning it.</p>
+      </article>
+      <article>
+        <div class="diagram">
+          <svg viewBox="0 0 260 130" aria-hidden="true">
+            <g stroke-dasharray="2 4" opacity=".55"><path d="M16 65H244M130 4V126"/><circle cx="130" cy="65" r="58"/></g>
+            <g transform="translate(130 65)"><use href="#disc"/><circle r="37" stroke-dasharray="1 3" stroke-width="8"/>
+              <g opacity=".4" stroke-dasharray="3 4"><path d="M-112 -21H-65a21 21 0 0 1 0 42H-112M112 -21H65a21 21 0 0 0 0 42H112"/></g>
+              <g transform="rotate(-21)"><path d="M-109 -21H-65a21 21 0 0 1 0 42H-109M109 -21H65a21 21 0 0 0 0 42H109"/>
+                <path d="M-42 -13Q-46 0 -42 13M42 -13Q46 0 42 13" stroke-width="4"/></g>
+              <path d="M-22 0A22 22 0 1 1 0 22m8 -8-8 8 10 4" stroke-width="2"/>
+            </g>
+          </svg>
+        </div>
+        <h3><small>03</small>Refine the grasp</h3>
+        <p>We use successful trials, failures and human corrections to update the robot’s policy, then test whether it can handle a different cap.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="archive" id="work">
+    <div class="wrap section">
+      <div class="label">Research archive</div>
+      <div class="split">
+        <h2>Selected work</h2>
+        <p>Earlier research by Yunsong Zhou and collaborators at Shanghai AI Laboratory and partner institutions.</p>
+      </div>
+      <div class="showcase">
+        <figure class="player">
+          <div class="screen">
+            <video controls playsinline muted loop preload="none" src="media/cutting.mp4" poster="media/cutting.jpg" aria-label="Two robotic hands cut red paper with scissors"></video>
+          </div>
+          <figcaption aria-live="polite">Paper cutting &nbsp; / &nbsp; Real robot · 2×</figcaption>
+          <div class="clips" role="group" aria-label="Sage-DexMan experiments">
+            <button aria-pressed="true" data-clip="cutting">Paper cutting</button>
+            <button aria-pressed="false" data-clip="bottle">Uncapping</button>
+            <button aria-pressed="false" data-clip="pipette">Pipetting</button>
+          </div>
+        </figure>
+        <div class="projects">
+          <article>
+            <h3><button aria-expanded="true" aria-controls="dex" data-clip="cutting"><small>01</small>Sage-DexMan</button></h3>
+            <div id="dex">
+              <p>Cutting paper takes two coordinated hands. One keeps the sheet taut while the other operates the scissors. Sage-DexMan models finger motion and hand–object interaction together.</p>
+              <a href="https://sage-physicalai.github.io/sage-dexman.github.io/" class="out">Project &amp; experiments ↗</a>
+            </div>
+          </article>
+          <article>
+            <h3><button aria-expanded="false" aria-controls="bapl" data-clip="bapl"><small>02</small>BAPL</button></h3>
+            <div id="bapl" hidden>
+              <p>When should a planner hand control to a learned skill? Boundary-Aware Policy Learning identifies where a skill can succeed, then expands that range by learning from previous attempts.</p>
+              <a href="https://kaipengfang.github.io/bapl-agentic-manip/" class="out">Project &amp; experiments ↗</a>
+            </div>
+          </article>
+          <article>
+            <h3><button aria-expanded="false" aria-controls="survey" data-clip="survey"><small>03</small>Dex Survey</button></h3>
+            <div id="survey" hidden>
+              <p>What does turning a ball between two fingers have in common with walking? This survey connects task planning, motion generation and contact control in dexterous manipulation.</p>
+              <a href="https://sage-physicalai.github.io/dexmanip_survey.github.io/" class="out">Read the survey ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap section">
+    <div class="label">About</div>
+    <div class="split">
+      <h2>GravityAI</h2>
+      <p class="lead">GravityAI is the research division of Gewu AI (<span lang="zh">格物通智</span>). Our goal is to give robotic hands the ability to improve their skills through everyday physical work.</p>
+    </div>
+    <div class="team">
+      <article>
+        <small>CEO &nbsp; / &nbsp; Gewu AI</small>
+        <h3>Dr. Jia Cai</h3>
+        <p>Jia studied robotic manipulation in space at Northwestern Polytechnical University. He later led research on world models and autonomous driving at Huawei.</p>
+        <a class="out" href="https://finance.people.com.cn/n1/2026/1023/c1004-40820447.html" hreflang="zh">In the press (Chinese) ↗</a>
+      </article>
+      <article>
+        <small>CTO &nbsp; / &nbsp; Gewu AI</small>
+        <h3>Dr. Yunsong Zhou</h3>
+        <p>Yunsong received his PhD in computer science from Shanghai Jiao Tong University. His research at Shanghai AI Laboratory spans dexterous manipulation, robot learning and generative models.</p>
+        <a class="out" href="https://zhouyunsong.github.io/">Research homepage ↗</a>
+      </article>
+    </div>
+  </section>
+  <section id="careers" class="wrap section">
+    <div class="label">Careers &amp; contact</div>
+    <div class="split">
+      <h2>Join GravityAI</h2>
+      <div>
+        <p>Interested in robot learning, tactile sensing or dexterous manipulation? Send Yunsong a short introduction, your CV and a project you’re proud of.</p>
+        <a class="more" href="mailto:zhouyunsong2017@gmail.com?subject=GravityAI%20%7C%20Joining%20the%20team">Get in touch <span>↗</span></a>
+        <div class="contact" id="contact">
+          <p>Research collaborations &amp; general inquiries</p>
+          <a href="mailto:zhouyunsong2017@gmail.com">zhouyunsong2017@gmail.com ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><a href="#top" class="brand"><img src="mark.svg" alt="">GravityAI</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap">
+  <a href="#top" class="brand"><img src="mark.svg?v=2" alt="">GravityAI</a>
+  <a href="#contact">Contact</a><a href="#top">Back to top ↑</a>
+</footer>
 </body></html>

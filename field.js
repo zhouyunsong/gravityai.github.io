@@ -1,5 +1,5 @@
 const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d');
-const control = document.querySelector('button');
+const control = document.querySelector('.field button');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const {sin,cos,PI} = Math;
 let seed=41;
