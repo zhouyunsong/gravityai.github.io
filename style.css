@@ -1,8 +1,10 @@
+@font-face{font-family:Manrope;src:url("fonts/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
 :root {
-  --ink:#151614;
-  --paper:#f8f8f5;
-  --muted:#565851;
-  --rule:#d6d6d0;
+  --ink:#252A32;
+  --blue:#1743A0;
+  --paper:#f8f9fb;
+  --muted:#505967;
+  --rule:#d6dbe3;
   --side:max(6vw,(100vw - 1640px)/2);
   background:var(--paper);
   color:var(--ink);
@@ -17,10 +19,10 @@ button{font:inherit;color:inherit;letter-spacing:inherit;padding:0;cursor:pointe
 .wrap{margin-inline:var(--side)}
 header,footer,nav,.brand,.more,.field figcaption,.label{display:flex;align-items:center}
 header,footer{position:relative;z-index:2;height:94px;font-size:15px;gap:40px}
-.brand{font-size:25px;font-weight:600;letter-spacing:-1.4px;gap:9px;margin-right:auto}
-.brand img{width:1.46em;aspect-ratio:1}
+.brand{font:690 25px Manrope,Arial,sans-serif;letter-spacing:-.037em;gap:.28em;margin-right:auto}
+.brand img{width:1.48em;aspect-ratio:1}
 nav{gap:clamp(26px,3vw,64px)}
-nav a:hover,footer a:hover,.more:hover,.out:hover,.contact a:hover{opacity:.62}
+nav a:hover,footer a:hover,.more:hover,.out:hover,.contact a:hover{color:var(--blue)}
 nav span{margin-left:4px}
 h1,h2,h3{font-weight:500;letter-spacing:-.055em;line-height:1.06}
 h2{font-size:clamp(40px,4.5vw,85px);text-wrap:balance}
@@ -28,18 +30,18 @@ h3{font-size:clamp(26px,2.3vw,44px);letter-spacing:-.045em}
 p{font-size:clamp(17px,1.32vw,24px);line-height:1.53;letter-spacing:-.015em;color:var(--muted);max-width:43em;text-wrap:pretty}
 .label,.field figcaption,small,.player figcaption{font:12px 'SFMono-Regular',Consolas,monospace;letter-spacing:.065em;text-transform:uppercase;color:var(--muted)}
 .label{gap:12px}
-.label:before{content:'';width:28px;border-top:1px solid}
+.label:before{content:'';width:28px;border-top:1px solid var(--blue)}
 .hero{position:relative;display:flex;align-items:center;height:clamp(610px,calc(96svh - 94px),min(68vw,1100px));overflow:clip}
 .copy{margin-left:var(--side);position:relative;z-index:1;transform:translateY(-6%)}
-h1{font-size:min(10vw,186px);letter-spacing:-.085em;margin:.16em 0 .18em -.052em;line-height:1.08}
-.copy p{font-size:clamp(20px,1.8vw,34px);line-height:1.36;max-width:18em;letter-spacing:-.035em;color:#494b45}
+h1{font:550 min(9.1vw,169px) Manrope,Arial,sans-serif;letter-spacing:-.039em;margin:.16em 0 .26em -.052em;line-height:1.08}
+.copy p{font-size:clamp(20px,1.8vw,34px);line-height:1.36;max-width:18em;letter-spacing:-.035em;color:#485162}
 .more{width:fit-content;gap:26px;margin-top:42px;padding-bottom:9px;border-bottom:1px solid;font-size:15px}
-.more span{font-size:21px;transition:transform .25s}
+.more span{color:var(--blue);font-size:21px;transition:transform .25s}
 .more:hover span{transform:translateY(4px)}
 .field{position:absolute;width:min(61vw,1140px);right:calc(var(--side) - min(8vw,145px));inset-block:0}
 canvas{width:100%;height:100%;display:block}
 .field figcaption{position:absolute;right:min(8vw,145px);bottom:26px;gap:12px;font-size:10px}
-.field button{border:1px solid #bcbeb6;border-radius:50%;width:34px;height:34px}
+.field button{border:1px solid #b8bfca;border-radius:50%;width:34px;height:34px}
 .field button:before{content:'';display:block;margin:auto;height:10px;width:3px;border-inline:2px solid}
 .field button.paused:before{border:5px solid transparent;border-left:8px solid;width:0;height:0;transform:translateX(4px)}
 
@@ -52,10 +54,12 @@ canvas{width:100%;height:100%;display:block}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:5vw}
 .steps article,.team article{border-top:1px solid var(--rule)}
 .diagram{display:grid;place-items:center;padding:clamp(26px,3vw,58px) 0}
+.diagram svg>path[stroke-width="2"],.diagram svg>path[stroke-width="4"],.steps small{color:var(--blue)}
+.diagram svg>path[stroke-width="2"],.diagram svg>path[stroke-width="4"]{stroke:var(--blue)}
 .diagram svg{width:78%;max-width:350px;fill:none;stroke:currentColor;stroke-width:1.25}
 .steps h3{display:flex;align-items:center;gap:16px;font-size:clamp(24px,2.1vw,38px)}
 .steps p,.team p{margin-top:18px;max-width:34em}
-.archive{--muted:#b8b9b4;--rule:#3f413e;background:#171816;color:#f8f8f5}
+.archive{--muted:#b7bfcd;--rule:#3a414e;--blue:#8fadff;background:#171b23;color:#f8f9fb}
 .archive .split{align-items:center}
 .showcase{display:grid;grid-template-columns:54% 40%;gap:6%;margin-top:clamp(36px,4.5vw,80px)}
 .screen{background:#0e0f0e;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -63,7 +67,7 @@ canvas{width:100%;height:100%;display:block}
 .screen[data-kind="survey"]{background:#fff}
 .player figcaption{font-size:11px;line-height:1.5;margin-top:17px}
 .clips{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
-.clips button{border-radius:22px;padding:10px 18px;border:1px solid #595b54;font-size:14px}
+.clips button{border-radius:22px;padding:10px 18px;border:1px solid #535d71;font-size:14px}
 .clips button:hover{border-color:var(--paper)}
 .clips button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
 .projects article{border-top:1px solid var(--rule)}
@@ -82,7 +86,7 @@ canvas{width:100%;height:100%;display:block}
 .contact{margin-top:46px}
 .contact p{font-size:15px;margin-bottom:8px}
 .contact a{letter-spacing:-.025em;font-size:clamp(18px,1.6vw,27px)}
-.preview{position:fixed;bottom:16px;left:16px;z-index:10;box-shadow:0 3px 16px #0002;background:#22231f;color:white;padding:12px 18px;border-radius:24px;font-size:14px}
+.preview{position:fixed;bottom:16px;left:16px;z-index:10;box-shadow:0 3px 16px #0002;background:var(--blue);color:white;padding:12px 18px;border-radius:24px;font-size:14px}
 @media(min-width:761px) and (max-width:1000px){
   .copy p{max-width:38vw}
   .steps{gap:2.5vw}
@@ -95,12 +99,12 @@ canvas{width:100%;height:100%;display:block}
 @media(max-width:760px){
   header,footer{height:74px;font-size:14px;gap:20px}
   .brand{font-size:21px;gap:6px}
-  nav{gap:18px}
+  nav{gap:18px;white-space:nowrap}
   nav span{display:none}
   .hero{display:block;height:auto;padding-top:9vw}
   .copy{transform:none;margin-right:var(--side)}
   .label{font-size:10px}
-  h1{font-size:19vw}
+  h1{font-size:17.5vw}
   .copy p{font-size:19px}
   .more{margin-top:22px;font-size:14px}
   .field{position:relative;width:106vw;right:3vw;height:94vw}
@@ -133,5 +137,6 @@ canvas{width:100%;height:100%;display:block}
   header,footer{font-size:clamp(12px,3.4vw,14px);gap:10px}
   .brand{font-size:clamp(18px,5.2vw,21px)}
 }
-@media(max-width:385px){nav a[href="#work"]{display:none}}
+@media(max-width:438px){nav a[href="#work"]{display:none}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.more span{transition:none}}
+h1 span{margin-left:.029em}

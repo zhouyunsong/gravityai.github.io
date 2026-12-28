@@ -1,3 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path fill-rule="evenodd" fill="#111210" d="M91 37C85 21 64 14 46 23C27 32 22 55 36 69C14 61 6 35 23 16C48-9 94 7 91 37Z M7 52C12 75 33 87 53 77C64 72 71 63 71 55L43 55L86 43C105 70 77 98 48 96C25 95 6 76 7 52Z"/>
+  <g transform="rotate(-18 50 50)">
+  <ellipse cx="50" cy="31" rx="40" ry="21" fill="none" stroke="#252A32" stroke-width="9"/>
+  <path fill="#252A32" d="M5 49Q50 87 95 49Q50 112 5 49Z"/>
+  <path fill="#1743A0" d="M18 72Q50 101 82 72Q50 122 18 72Z"/>
+  </g>
 </svg>

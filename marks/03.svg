@@ -1,3 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path fill-rule="evenodd" fill="#111210" d="M98 18C66 10 18 51 23 73C27 89 68 69 73 55L38 64L98 33C94 69 34 104 10 85C-17 62 49-4 98 18Z"/>
+  <circle cx="50" cy="35" r="22" fill="#1743A0"/>
+  <path stroke="#252A32" stroke-width="9" fill="none" d="M2 38C24 38 24 68 50 68S76 38 98 38M2 56C24 56 24 85 50 85S76 56 98 56"/>
 </svg>

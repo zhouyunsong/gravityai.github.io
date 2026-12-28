@@ -1,12 +1,19 @@
 // A preview URL only changes the mark for this page view.
 const mark = new URLSearchParams(location.search).get('mark');
 if (/^(0[1-9]|10)$/.test(mark)) {
-  const file = 'marks/' + mark + '.svg';
-  document.querySelectorAll('.brand img').forEach(img => img.src = file);
-  document.querySelector('link[rel=icon]').href = file;
+  const file = 'marks/' + mark + '.svg?v=3';
+  const apply = url => {
+    document.querySelectorAll('.brand img').forEach(img => img.src = url);
+    document.querySelector('link[rel=icon]').href = url;
+  };
+  apply(file);
+  setColors(palettes[palette]);
+  if (palette !== 'cobalt') {
+    readMark(file).then(svg => apply(svgURL(tintMark(svg, palettes[palette])))).catch(() => apply(file));
+  }
   const back = document.createElement('a');
   back.className = 'preview';
-  back.href = 'marks/index.html#' + mark;
+  back.href = 'marks/?tone=' + palette + '#' + mark;
   back.textContent = '← All marks  /  ' + mark;
   document.body.append(back);
 }

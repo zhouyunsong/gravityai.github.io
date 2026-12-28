@@ -1,3 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path fill-rule="evenodd" fill="#111210" d="M97 12H45Q27 12 19 31L5 67Q-2 87 21 87L34 87L52 68H26L41 31Z M34 56L70 56L31 93L80 81L96 39H51Z"/>
+  <g transform="rotate(-16 50 50)">
+  <path fill="#252A32" d="M0 24Q50 3 100 24Q50 30 0 24Z M2 34Q50 39 98 34C70 65 30 65 2 34Z"/>
+  <path fill="#1743A0" d="M13 50Q50 74 87 50Q50 131 13 50Z"/>
+  </g>
 </svg>

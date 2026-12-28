@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>@media(prefers-color-scheme:dark){path:first-of-type{fill:#f8f9fb}path:last-of-type{fill:#8fadff}}</style>
+  <path fill="#252A32" d="M91 26C64-12 4 2 4 51C4 87 45 107 79 86C18 103 4 18 66 19Q79 19 91 26Z"/>
+  <path fill="#1743A0" d="M70 26C26 23 22 80 62 80C82 80 98 63 96 41H61V54H79C70 78 31 55 70 26Z"/>
+</svg>
